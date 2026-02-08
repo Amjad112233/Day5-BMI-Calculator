@@ -11,4 +11,4 @@ This program calculates Body Mass Index using functions.
 - Python
 
 ## Author
-Your Name
+Amjad Iqbal
